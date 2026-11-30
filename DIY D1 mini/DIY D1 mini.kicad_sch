@@ -4136,7 +4136,7 @@
 		)
 		(uuid "45eb1fa6-8a76-434b-9f26-77a933bcb94a")
 	)
-	(label "RX"
+	(label "D3"
 		(at 147.32 35.56 0)
 		(effects
 			(font
