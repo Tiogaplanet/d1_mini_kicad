@@ -6012,7 +6012,7 @@
 				)
 			)
 		)
-		(property "Value" "ME6211C30M5"
+		(property "Value" "ME6211C33M5G-N"
 			(at 210.82 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
